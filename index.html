@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibliotech</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=menu"/>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/home.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+     <h1 id="logo_nav"> BIBLIOTECH</h1>
+
+        <ul id="nav_list">
+
+         <li class="nav-item active">
+           <a href="#Home"> Inicio</a></li>
+         <li class="nav-item">
+           <a href="#Livros"> Livros</a></li>
+         <li class="nav-item">
+           <a href="#Login"> Pesquisar</a></li>
+        </ul>
+        <button class="btn-default">
+        Login
+        </button>
+        <button id="mobile_btn">
+          <span class="material-symbols-outlined">
+menu
+</span>  
+        </button>
+        
+        </nav>
+        <div id="mobile_menu">
+
+            <ul id="mobile_nav_list">
+         <li class="nav-item"></li> 
+           <a href="#Home"> Inicio</a></li>
+         <li class="nav-item"></li>
+           <a href="#Livros"> Livros</a></li>
+         <li class="nav-item"></li> 
+           <a href="#Login"> Pesquisar</a></li>
+        </ul>  
+        <button class="mobile_btn">
+        Login
+        </button>
+        </div>
+    </header>
+
+    <main id="content">
+
+        <section id="home">
+          <div class="shape"></div>
+
+        <div id="cta">
+         <h2 class="title">Para <span> ler</span> a qualquer hora</h2>
+
+         <p class="description"> Encontre o seu livro favorito para ler onde e quando quiser!</p>
+         <div id="cta_button">
+          <a href="#" class="btn-default">Explorar</a>
+          </div>
+          
+        </div>
+        
+
+        <div id="banner">
+        <img src="src/images/garotaelivros.jpeg" alt="">
+        </div>
+        </section>
+    </main>
+    <script src="javascript/script.js"></script>
+</body>
+</html>
