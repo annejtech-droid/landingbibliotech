@@ -1,16 +1,24 @@
 header{
     width:100%;
     padding: 28px 8%;
+    position: sticky;
+    top: 0;
+    background-color: rgb(244, 246, 247);
+    z-index: 3;
 }
 #navbar{
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: space-between;
+    
 }
 #logo_nav{
     font-size: 24px;
     color: black;
+}
+#logo_nav span{
+    color: blueviolet;
 }
 #nav_list{
     display: flex;
@@ -29,11 +37,29 @@ header{
 }
 #mobile_btn{
     display: none;
+    background-color: blueviolet;
 }
 
 #mobile_menu{
     display: none;
+    text-decoration: none;
 }
+#mobile_nav_list{
+    background-color: rgb(244, 246, 247);
+}
+#mobile_nav_list a{
+    text-decoration: none;
+    color: #1d1d1d;
+
+}
+.mobile_btn{
+    background-color: blueviolet;
+    border: none;
+    border-radius: 10px;
+    font-size:1.0rem ;
+
+}
+
 
 @media screen and (max-width:1170px) {
     #nav_list,
